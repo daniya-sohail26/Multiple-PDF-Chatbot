@@ -1,7 +1,7 @@
 langchain
 langchain-text-splitters
 langchain-community
-pypdf
+pypdf2
 faiss-cpu
 python-dotenv
 streamlit
